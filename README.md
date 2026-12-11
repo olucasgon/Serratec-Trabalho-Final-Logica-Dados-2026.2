@@ -1,0 +1,1 @@
+# Serratec-Trabalho-Final-Logica-Dados-2026.2
