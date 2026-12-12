@@ -1,1 +1,9 @@
-# Serratec-Trabalho-Final-Logica-Dados-2026.2
+# Serratec-Dados-Logica-Trabalho-Final
+
+## Integrantes:
+###  Alex Filipe da Silva Correia
+### Bruno Rodrigues Silveira
+###  Helison Emygdio Silva
+###  Lucas Gonzaga Rodrigues
+###  Maurício Graça Vieira Wendling
+###  Pedro Rodrigues Couto
