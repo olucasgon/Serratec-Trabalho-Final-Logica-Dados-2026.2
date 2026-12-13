@@ -1,0 +1,122 @@
+main() (lucas
+
+1 - menu principal (pedro
+
+2 - cadastro de clientes (pedro
+
+def cadastrar_clientes
+
+pk - codigo_cliente
+codigo cliente (gera aut)
+nome completo
+telefone
+cpf
+
+nao permitir cadastrar clientes com nome vazio
+nao permitir cadastrar clientes com cpf ja existente
+o telefone devera ser preenchido obrigatoriamente
+cada cliente deverá possuir um codigo unico
+
+
+3 - cadastro de veiculos (pedro
+
+def cadastrar_veiculos ()
+
+pk - codigo_veiculo 
+(cada cliente cadastra um veiculo)
+codigo do veiculo (gerado aut)
+codigo do cliente resp
+marca
+modelo
+ano de fabricação
+placa
+
+nao permitir cadastrar um veiculo sem um cliente previamente cadastrado
+nao permitir cadastrar duas vezes a mesma placa
+o ano deverá ser validado
+a placa deverá ser armazenada para identificação do veiculo
+
+
+4 - registrar serviço (helison
+
+def registrar_servico()
+
+serviços: 
+1 - troca de oleo (180,00)
+2 - alinhamento (100,00)
+3 - balanceamento (80,00)
+4 - revisao completa (450,00)
+5 - troca de pastilhas de freio (250,00)
+6 - diagnóstico eletrônico (120,00)
+
+solicita:
+1 - solicitar a placa do veiculo.
+2 - verificar se o veiculo está cadastrado.
+3 - apresentar os servicos disponíveis.
+4 - permitir selecionar o serviço desejado.
+5 - armazenar a data de entrada do veículo.
+6 - armazenar o valor do serviço.
+7 - registrar o status como "Em andamento".
+
+um veículo podera possuir varios serviços registrados
+não permitir registrar serviços para veículos que não estejam cadastrados
+cada serviço deverá possuir um código único
+o valor devera ser armazenado para calculo do faturamento
+
+
+5 - listar veículos (alex
+
+def apresentar_veiculos()
+
+listar veículos cadastrados
+
+caso não exista veiculo cadastrado:
+exibir: "Não existem veículos cadastrados!"
+
+
+6 - consultar serviços (bruno
+
+def consultar_servicos
+
+identificar pela placa (input placa)
+
+exibir: 
+dados do veiculo
+codigo do serviço
+descrição do serviço
+data de entrada
+valor
+situação do serviço
+7 - finalizar serviço (bruno
+
+def finalizar_servico()
+
+localizar serviço pelo codigo 
+alterar situação de em andamento para finalizado
+
+após finalização:
+registrar data de conclusao
+atualizar o faturamento da oficina
+exibir uma mensagem informando que o serviço foi finalizado com sucesso
+
+não permitir finalizar novamente um serviço que já esteja concluido
+
+
+8 - faturamento (mauricio
+
+def faturamento()
+
+exibir:
+quantidade total de serviços registrados
+quantidade de serviços em andamento
+quantidade de serviços finalizados
+valor total dos serviços finalizados
+valor total dos serviços em andamento
+faturamento geral da oficina
+
+*somente os serviços finalizados deverão ser contabilizados como faturamento recebido, em andamento não entra, só contabiliza
+
+9 - exportação e importação (lucas
+
+opção para salvar os cadastros e serviços em arquivos json
+carga nos cadastros podendo ser feita em arquivos .csv ou no formato json.
