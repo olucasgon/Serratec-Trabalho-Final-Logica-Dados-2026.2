@@ -5,7 +5,7 @@ def cadastrar_veiculo(clientes, veiculos, codigo_veiculo):
     # Verificar se existe algum cliente cadastrado, se a lista estiver vazia, não permite cadastrar veículos novos
     if len(clientes) == 0:
         print("Cadastre um cliente antes de cadastrar um veículo!")
-        return codigo_veiculo
+        return #menu()
 
     # Apresentar os clientes cadastrados
     print("\nClientes cadastrados: ")
