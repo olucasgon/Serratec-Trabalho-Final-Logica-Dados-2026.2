@@ -1,3 +1,5 @@
+import os 
+
 def faturamento(servicos_registrados):
     qtd_servicos = len(servicos_registrados)
     qtd_andamento = 0
@@ -16,6 +18,7 @@ def faturamento(servicos_registrados):
 #exibe apenas o faturamento dos serviços concluidos
     faturamento_total = valor_finalizados 
 
+    os.system("cls" if os.name == "nt" else "clear") 
     print("\n =-=-RELATÓRIO DE FATURAMENTO -=-=" )
     print(f"Total de serviços registrados: {qtd_servicos}")
     print(f"Serviços em andamento: {qtd_andamento}")
