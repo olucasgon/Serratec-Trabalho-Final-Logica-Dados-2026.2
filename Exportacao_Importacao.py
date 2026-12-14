@@ -15,43 +15,56 @@ def importar_json(clientes, veiculos, servicos):
     try:
         with open("dados.json", "r", encoding="utf-8") as arquivo:
             texto = arquivo.read()
-    
-            dados = json.loads(texto)
-
-            for cliente in dados["clientes"]:
-                clientes.append(cliente)
-            for veiculo in dados["veiculos"]:
-                veiculos.append(veiculo)
-            for servico in dados["servicos"]:
-                servicos.append(servico)
-                
     except FileNotFoundError:
-            print("Arquivo dados.json não encontrado!")
-            return
+        print("Arquivo dados.json não encontrado!")
+        return
+
+    dados = json.loads(texto)
+
+    #limpar a lista para não duplicar os dados
+    clientes.clear()
+    veiculos.clear()
+    servicos.clear()
+
+    for cliente in dados["clientes"]:
+        clientes.append(cliente)
+    for veiculo in dados["veiculos"]:
+        veiculos.append(veiculo)
+    for servico in dados["servicos"]:
+        servicos.append(servico)
+
+    print(f"Importados: {len(clientes)} clientes, {len(veiculos)} veículos e {len(servicos)} serviços.")
 
 def importar_csv(clientes, codigo_cliente):
     try:
         with open("clientes.csv", "r", encoding="utf-8", newline="") as arquivo:
             leitor = csv.DictReader(arquivo)
+            # Tira os espaços do cabeçalho ("nome, telefone, cpf" vira "nome,telefone,cpf")
+            leitor.fieldnames = [campo.strip() for campo in leitor.fieldnames]
+
             for linha in leitor:
+                nome = linha["nome"].strip()
+                telefone = linha["telefone"].strip()
+                cpf = linha["cpf"].strip()
+
                 cpf_existe = False
                 for cliente in clientes:
-                    if cliente["cpf"] == linha["cpf"]:
+                    if cliente["cpf"] == cpf:
                         cpf_existe = True
 
-                if linha["nome"] == "" or linha["telefone"] == "" or cpf_existe:
-                    print("Linha ignorada:", linha['nome'])
+                if nome == "" or telefone == "" or cpf_existe:
+                    print("Linha ignorada:", nome)
                     continue
 
                 cliente = {
                     "codigo": codigo_cliente,
-                    "nome": linha["nome"],
-                    "telefone": linha["telefone"],
-                    "cpf": linha["cpf"]
+                    "nome": nome,
+                    "telefone": telefone,
+                    "cpf": cpf
                 }
                 clientes.append(cliente)
                 codigo_cliente += 1
-                print("Cliente importado:", linha['nome'])
+                print("Cliente importado:", nome)
 
     except FileNotFoundError:
         print("Arquivo clientes.csv não encontrado!")
