@@ -10,7 +10,7 @@ def exportar_json(clientes, veiculos, servicos):
         arquivos.write(texto)
         
     print("Cadastros e serviços salvos em dados.json!")
-        
+       
 def importar_json(clientes, veiculos, servicos):
     try:
         with open("dados.json", "r", encoding="utf-8") as arquivo:
@@ -39,7 +39,6 @@ def importar_csv(clientes, codigo_cliente):
     try:
         with open("clientes.csv", "r", encoding="utf-8", newline="") as arquivo:
             leitor = csv.DictReader(arquivo)
-            # Tira os espaços do cabeçalho ("nome, telefone, cpf" vira "nome,telefone,cpf")
             leitor.fieldnames = [campo.strip() for campo in leitor.fieldnames]
 
             for linha in leitor:
