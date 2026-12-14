@@ -1,0 +1,68 @@
+{
+  "clientes": [
+    {
+      "codigo": 1,
+      "nome": "João",
+      "telefone": "2422312231",
+      "cpf": "3213213211"
+    },
+    {
+      "codigo": 2,
+      "nome": "maria",
+      "telefone": "2440028922",
+      "cpf": "12312332112"
+    },
+    {
+      "codigo": 3,
+      "nome": "lucas",
+      "telefone": "2422122212",
+      "cpf": "98798798778"
+    }
+  ],
+  "veiculos": [
+    {
+      "codigo": 1,
+      "codigo_cliente": 1,
+      "marca": "Chevrolet",
+      "modelo": "Chevette",
+      "ano": 1980,
+      "placa": "BRA1234"
+    },
+    {
+      "codigo": 2,
+      "codigo_cliente": 2,
+      "marca": "chevrolet",
+      "modelo": "corsa",
+      "ano": 2000,
+      "placa": "ADS1010"
+    },
+    {
+      "codigo": 3,
+      "codigo_cliente": 3,
+      "marca": "chevrolet",
+      "modelo": "onix",
+      "ano": 2020,
+      "placa": "TIC2020"
+    }
+  ],
+  "servicos": [
+    {
+      "codigo": 1,
+      "placa": "BRA1234",
+      "descricao": "Troca de óleo",
+      "data_entrada": "14122026",
+      "data_conclusao": null,
+      "valor": 180.0,
+      "status": "Em andamento"
+    },
+    {
+      "codigo": 2,
+      "placa": "BRA1234",
+      "descricao": "Troca de pastilhas de freio",
+      "data_entrada": "14122026",
+      "data_conclusao": "14122026",
+      "valor": 250.0,
+      "status": "Finalizado"
+    }
+  ]
+}
