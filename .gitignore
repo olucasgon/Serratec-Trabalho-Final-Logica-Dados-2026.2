@@ -1,0 +1,6 @@
+# Cache do Python (gerado automaticamente ao rodar o programa)
+__pycache__/
+*.pyc
+
+# Arquivo temporário da extensão Code Runner do VS Code
+tempCodeRunnerFile.py

@@ -7,6 +7,7 @@ from Finalizar_Servicos import finalizar_servico
 from Registar_Servicos import registrar_servico
 from Listar_veiculos import listar_veiculos
 from Faturamento import faturamento
+from Exportacao_Importacao import menu_importar_exportar
 
 
 def menu(): #tentar aplicas
@@ -75,7 +76,7 @@ def menu(): #tentar aplicas
                 
                 case 8:
                     #exportar / importar dados
-                    print("em produção")
+                    codigo_cliente, codigo_veiculo = menu_importar_exportar(clientes, veiculos, servicos, codigo_cliente, codigo_veiculo)
                      
 
                 case 0:
