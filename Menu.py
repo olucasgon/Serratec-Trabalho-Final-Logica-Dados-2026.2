@@ -2,12 +2,11 @@ import os
 
 from Cadastrar_Cliente import cadastrar_cliente
 from Cadastrar_Veiculo import cadastrar_veiculo
+from Consultar_Servicos import consultar_servicos
+from Finalizar_Servicos import finalizar_servico
 from Registar_Servicos import registrar_servico
 from Listar_veiculos import listar_veiculos
-#falta ser criada a Consultar_Servicos.py
-#falta ser criada a Finalizar_Servico.py
 from Faturamento import faturamento
-from Exportacao_Importacao import exportar_importar
 
 
 def menu(): #tentar aplicas
@@ -38,7 +37,7 @@ def menu(): #tentar aplicas
         try:
             opcao = int(input("Escolha uma opção: ").strip())
 
-            if opcao < 1 or opcao > 8:
+            if opcao < 0 or opcao > 8:
                 raise ValueError("Opção inválida, digite uma nova opção.")
 
             match opcao:
@@ -63,26 +62,28 @@ def menu(): #tentar aplicas
                     listar_veiculos(veiculos)
                     
                 case 5:
-                    #consultar serviço
-                    #ainda falta ser criada
+                    #Consultar serviços
+                    consultar_servicos(veiculos, servicos)
 
                 case 6:
                     #finalizar serviço
-                    #ainda falta ser criada
+                    finalizar_servico(servicos)
+                    
                 case 7:
                     #faturamento
                     faturamento(servicos)
                 
                 case 8:
                     #exportar / importar dados
+                    print("em produção")
                      
 
                 case 0:
                     print("\nEncerrando o sistema da Oficina Mecanica. Até logo!")
                     break
                     
-
+            input("\nPressione ENTER para voltar ao menu...")
                 
         except ValueError:
-            print("\nEntrada inválida! Digite apenas um número inteiro entre 1 e 7.")
+            print("\nEntrada inválida! Digite apenas um número inteiro entre 0 e 8.")
             input("Pressione ENTER para tentar novamente...")

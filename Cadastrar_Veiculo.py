@@ -8,7 +8,7 @@ def cadastrar_veiculo(clientes, veiculos, codigo_veiculo):
         return codigo_veiculo
 
     # Apresentar os clientes cadastrados
-    print("\nClientes cadastrados: ")
+    print("\nClientes cadastrados:")
 
     # Percorrer a lista clientes
     for cliente in clientes:
@@ -34,9 +34,10 @@ def cadastrar_veiculo(clientes, veiculos, codigo_veiculo):
     # Verificar se o código informado pertence a algum cliente
     if cliente_encontrado is None:
         print("Cliente não encontrado!")
-        return codigo_veiculo #precisava que ele retornasse o código do veículo para não perder a contagem de veículos cadastrados
+        return codigo_veiculo
 
-    marca = input("Marca:").strip()
+    # Cadastrando veículo
+    marca = input("Marca: ").strip()
     modelo = input("Modelo: ").strip()
     ano = input("Ano de fabricação: ")
 
@@ -74,6 +75,5 @@ def cadastrar_veiculo(clientes, veiculos, codigo_veiculo):
     # Incrementar o código 
     codigo_veiculo += 1
 
-    # Devolver o contador atualizado para a main()
+    # Devolver o contador atualizado para o menu
     return codigo_veiculo
-

@@ -25,13 +25,3 @@ def faturamento(servicos_registrados):
     print(f"Valor total dos serviços em andamento: R$ {valor_andamento:.2f}")
     print(f"Faturamento total: R$ {faturamento_total:.2f}")
     print("=-=-=" * 9)
-
-
-#     #tEste da def
-# teste = [
-#     {"descricao": "Troca de óleo", "valor": 180.00, "status": "Finalizado"},
-#     {"descricao": "Alinhamento", "valor": 100.00, "status": "Em andamento"},
-#     {"descricao": "Revisão completa", "valor": 450.00, "status": "Finalizado"},
-# ]
-
-# faturamento(teste)
