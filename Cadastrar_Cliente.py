@@ -1,6 +1,8 @@
+import os 
 ## função para cadastrar_cliente
 def cadastrar_cliente(clientes, codigo_cliente):
-
+    
+    os.system("cls" if os.name == "nt" else "clear") 
     print("\n===== CADASTRO DE CLIENTE =====")
 
     # Solicitar o nome do cliente e remove espaços

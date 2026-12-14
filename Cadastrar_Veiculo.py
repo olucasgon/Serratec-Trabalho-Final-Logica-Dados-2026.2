@@ -1,5 +1,7 @@
-def cadastrar_veiculo(clientes, veiculos, codigo_veiculo):
+import os
 
+def cadastrar_veiculo(clientes, veiculos, codigo_veiculo):
+    os.system("cls" if os.name == "nt" else "clear") 
     print("\n===== CADASTRO DE VEÍCULO ======")
 
     # Verificar se existe algum cliente cadastrado, se a lista estiver vazia, não permite cadastrar veículos novos

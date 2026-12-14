@@ -1,5 +1,8 @@
+import os
+
 def consultar_servicos(veiculos, servicos):
-   
+    
+    os.system("cls" if os.name == "nt" else "clear") 
     print("\n===== CONSULTA DE SERVIÇOS =====")
    
     if len(veiculos)==0:
