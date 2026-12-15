@@ -11,14 +11,14 @@ O sistema é uma aplicação modular em **Python** para gerenciamento operaciona
 * **Gestão de Clientes e Veículos:** Cadastro com geração automática de códigos únicos, validação de CPF, controle de placas sem duplicidade e listagem geral.
 * **Controle de Ordens de Serviço:** Registro de serviços pré-tabelados por placa, acompanhamento de status (`Em andamento` / `Finalizado`) com datas de entrada e conclusão, e consulta detalhada por veículo.
 * **Relatório de Faturamento:** Consolidação automática de serviços registrados, valores em aberto (`Em andamento`) e receita efetivamente recebida (`Finalizados`).
-* **Persistência de Dados:** Exportação e carga inicial de cadastros e serviços em arquivos **JSON** e **CSV**[cite: 3, 4, 5, 6].
+* **Persistência de Dados:** Exportação e carga inicial de cadastros e serviços em arquivos **JSON** e **CSV**.
 
 ---
 
 ## 🛠️ Tecnologias Utilizadas
 
-* **Linguagem:** Python 3[cite: 3]
-* **Manipulação de Arquivos:** Módulos nativos `json` e `csv`[cite: 6]
+* **Linguagem:** Python 3
+* **Manipulação de Arquivos:** Módulos nativos `json` e `csv`
 * **Versionamento:** Git & GitHub
 
 ---
